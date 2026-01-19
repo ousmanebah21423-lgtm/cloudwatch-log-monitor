@@ -1,0 +1,5 @@
+{
+    "log_group_name": "/aws/lambda/TestLogFunction",
+    "keywords": ["ERROR", "WARNING"],
+    "sns_topic_arn": "arn:aws:sns:us-east-2:123456789012:LogAlerts"
+}
